@@ -1,0 +1,650 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Boom Town Groomer | Pet Grooming in College Station, TX</title>
+<meta name="description" content="Affordable grooming in Bryan-College Station. Call Boom Town Groomer at (979) 595-7904 to book at 415 Graham Road, College Station, TX.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#C62828">
+<link rel="icon" href="assets/favicon.png" type="image/png">
+<style>
+@font-face{font-family:"Baloo 2";src:url("fonts/Baloo2-VariableFont_wght.ttf") format("truetype");font-weight:400 800;font-display:swap}
+@font-face{font-family:"Nunito Sans";src:url("fonts/NunitoSans-VariableFont.ttf") format("truetype");font-weight:200 1000;font-display:swap}
+:root{--coral:#C62828;--sky:#A9DDF5;--cream:#FFF8E9;--ink:#123B4A;--muted:#345867;--sun:#FFE17D;--white:#FFFFFF;--peach:#FFE1D3;--sky-soft:#E0F3FB;--on-coral:#FFF8E9}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:12px}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:"Nunito Sans",sans-serif;font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img,svg{display:block;max-width:100%}
+h1,h2,h3,h4,p,ul,ol,figure{margin:0}
+ul,ol{padding:0;list-style:none}
+h1,h2,h3{font-family:"Baloo 2",sans-serif;font-weight:800;line-height:1.02;letter-spacing:-.015em}
+h1{font-size:60px;line-height:.96;letter-spacing:-.025em}
+h2{font-size:42px;line-height:1.02}
+h3{font-size:32px;line-height:1.05;font-weight:700}
+a{color:inherit;text-underline-offset:4px}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--ink);outline-offset:4px;box-shadow:0 0 0 2px var(--cream)}
+.footer a:focus-visible{outline-color:var(--sun);box-shadow:none}
+.icon{width:20px;height:20px;flex:none}
+.wrap{width:100%;max-width:1240px;margin:auto;padding-inline:20px}
+.skip{position:absolute;left:12px;top:-80px;z-index:100;background:var(--cream);padding:10px 16px;border-radius:12px}
+.skip:focus{top:12px}
+.top{background:var(--coral);position:relative;overflow:hidden}
+.header{padding-top:14px;position:relative;z-index:5}
+.header-row{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;min-width:0}
+.brand img{width:52px;height:52px;border-radius:50%;background:#fff;border:2px solid var(--ink);flex:none}
+.brand-name{font:800 23px/.9 "Baloo 2",sans-serif;letter-spacing:-.01em}
+.brand-name small{display:block;font:700 12px/1.3 "Nunito Sans",sans-serif;letter-spacing:.08em;text-transform:uppercase;margin-top:3px}
+.header-call{min-height:44px;padding:8px 16px;font-size:17px;box-shadow:0 3px 0 var(--ink)}
+.header-call .icon{width:17px;height:17px}
+.header-call .desk{display:none}
+nav{margin-top:12px;background:var(--cream);border:2px solid var(--ink);border-radius:999px;padding:2px 6px}
+nav ul{display:flex;justify-content:space-around}
+nav a{display:flex;align-items:center;justify-content:center;min-height:44px;padding:4px 8px;text-decoration:none;font-weight:700;font-size:15px;border-radius:999px}
+nav a:hover{background:var(--sky)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:10px 24px;border:2px solid var(--ink);border-radius:999px;font:700 20px/1.1 "Baloo 2",sans-serif;text-decoration:none;text-align:center;box-shadow:0 4px 0 var(--ink);transition:transform .18s cubic-bezier(.3,1.6,.5,1),box-shadow .18s,background .18s}
+.btn:hover{transform:translateY(-2px) rotate(-1deg);box-shadow:0 6px 0 var(--ink)}
+.btn:active{transform:translateY(3px);box-shadow:0 1px 0 var(--ink)}
+.primary{background:var(--ink);color:var(--cream)}
+.primary:hover{background:#0B2B36}
+.sun{background:var(--sun);color:var(--ink)}
+.sun:hover{background:var(--white)}
+.light{background:var(--cream);color:var(--ink)}
+.light:hover{background:var(--white)}
+.textlink{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-weight:800;text-decoration:underline;text-decoration-thickness:2px}
+.hero{padding-top:30px;padding-bottom:12px;position:relative}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;border:2px solid var(--ink);border-radius:999px;background:var(--cream);padding:4px 13px 4px 9px;font-size:13px;line-height:1.4;font-weight:800;letter-spacing:.06em;text-transform:uppercase;transform:rotate(-2deg)}
+.eyebrow .paw{width:17px;height:17px}
+.hero h1{margin-top:18px;max-width:10ch}
+.hero h1 .line2{display:inline-block;position:relative;transform:rotate(-2deg);transform-origin:left center;background:var(--cream);padding:0 12px 5px;margin-top:7px;border-radius:22px 28px 18px 26px;border:2px solid var(--ink);box-shadow:4px 5px 0 var(--ink)}
+.lead{margin-top:22px;font-size:18px;line-height:1.55;font-weight:600;max-width:470px}
+.hero-actions{display:flex;flex-direction:column;gap:12px;margin-top:24px}
+.hero-note{font-size:14px;font-weight:700;text-align:center}
+.hero-note a{display:inline-block;padding:3px 0}
+.hero-visual{position:relative;height:410px;margin-top:10px}
+.hero-burst{position:absolute;width:365px;height:365px;left:50%;top:22px;transform:translateX(-50%) rotate(4deg)}
+.hero-photo{position:absolute;width:270px;height:310px;left:50%;top:48px;transform:translateX(-50%) rotate(-4deg);overflow:hidden;border:8px solid var(--cream);border-radius:48% 48% 32px 32px / 40% 40% 32px 32px;outline:2px solid var(--ink);background:var(--cream)}
+.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:62% 35%}
+.mini-photo{position:absolute;right:0;bottom:6px;width:124px;height:124px;padding:6px;background:var(--cream);border:2px solid var(--ink);border-radius:25px;transform:rotate(9deg);box-shadow:3px 4px 0 var(--ink)}
+.mini-photo img{width:100%;height:100%;object-fit:cover;object-position:45% 25%;border-radius:17px}
+.boom{position:absolute;left:0;bottom:32px;width:124px;height:124px;transform:rotate(-12deg);display:grid;place-items:center}
+.boom>svg{position:absolute;inset:0;width:100%;height:100%}
+.boom span{position:relative;font:800 36px/1 "Baloo 2",sans-serif;letter-spacing:-.02em}
+.sparkle{position:absolute;width:30px;height:30px;color:var(--cream)}
+.sp1{right:12px;top:20px;transform:rotate(12deg)}
+.sp2{left:12px;top:100px;width:22px;height:22px;color:var(--ink)}
+.wave{line-height:0;height:48px;margin-top:-1px;margin-bottom:-1px}
+.wave svg{width:100%;height:100%}
+.services{background:var(--cream);padding:24px 0 56px}
+.quick{background:var(--white);border:2px solid var(--ink);border-radius:28px;box-shadow:0 5px 0 var(--ink);overflow:hidden;margin-top:-2px}
+.quick>div{display:flex;gap:12px;align-items:flex-start;padding:16px 18px}
+.quick>div+div{border-top:1.5px dashed #123B4A66}
+.qicon{width:42px;height:42px;border-radius:14px;display:grid;place-items:center;flex:none;background:var(--sky)}
+.quick>div:nth-child(2) .qicon{background:var(--peach)}
+.quick>div:nth-child(3) .qicon{background:var(--sun)}
+.quick strong{display:block;font:700 19px/1.15 "Baloo 2",sans-serif;margin-bottom:3px}
+.quick p{font-size:14px;line-height:1.45}
+.quick .ph-inline{font-size:12px;font-weight:800;letter-spacing:.03em}
+.section-head{text-align:center;margin:52px auto 30px;max-width:720px}
+.kicker{display:flex;align-items:center;justify-content:center;gap:8px;font-size:13px;line-height:1.3;font-weight:800;text-transform:uppercase;letter-spacing:.1em;margin-bottom:10px}
+.kicker .paw{width:16px;height:16px}
+.section-head p:last-child{margin-top:14px;font-size:17px}
+.mark{display:inline-block;position:relative;transform:rotate(-2deg)}
+.mark:after{content:"";position:absolute;left:2px;right:2px;bottom:0;height:.22em;background:var(--coral);z-index:-1;border-radius:99px}
+.service-cards{display:grid;gap:22px}
+.card{border:2px solid var(--ink);border-radius:30px}
+.service{padding:24px 22px 22px;box-shadow:0 6px 0 var(--ink);position:relative}
+.service.full{background:var(--sky);transform:rotate(-.6deg)}
+.service.bath{background:var(--peach);transform:rotate(.6deg)}
+.service-top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px}
+.service-icon{width:64px;height:64px;position:relative;display:grid;place-items:center}
+.service-icon>.burst{position:absolute;inset:0;width:64px;height:64px}
+.service-icon>.icon{position:relative;width:26px;height:26px}
+.price-tag{background:var(--cream);border:1.5px solid var(--ink);border-radius:999px;padding:5px 12px;font-size:13px;font-weight:800;line-height:1.3}
+.service h3{font-size:36px}
+.includes{font-size:13px;text-transform:uppercase;letter-spacing:.08em;font-weight:800;margin:18px 0 10px}
+.checklist{display:grid;grid-template-columns:1fr 1fr;gap:7px 10px}
+.checklist li{display:flex;align-items:flex-start;gap:6px;font-size:14px;line-height:1.35;font-weight:600}
+.checklist .icon{width:16px;height:16px;margin-top:1px;stroke-width:3}
+.service .btn{width:100%;margin-top:22px}
+.service-note{font-size:14px;margin-top:12px;text-align:center;font-weight:600}
+.extras{margin-top:32px;background:var(--white);border:2px solid var(--ink);border-radius:30px;overflow:hidden}
+.extras h3{padding:20px 22px 16px;font-size:27px}
+.extra{padding:20px 22px;border-top:1.5px dashed #123B4A66;display:grid;gap:10px}
+.extra-title{display:flex;align-items:center;gap:12px}
+.extra h4{font:700 23px/1.1 "Baloo 2",sans-serif}
+.dot{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;flex:none;background:var(--sun);border:1.5px solid var(--ink)}
+.dot .paw{width:21px;height:21px}
+.extra p{font-size:15px;line-height:1.55}
+.ph{display:inline-block;border:1.5px dashed currentColor;border-radius:8px;padding:1px 7px;font:800 12px/1.5 "Nunito Sans",sans-serif;letter-spacing:.04em;vertical-align:1px;background:var(--cream);color:var(--ink)}
+.placeholder{border:2px dashed var(--ink);border-radius:18px;padding:14px 16px;background:var(--cream);font-size:14px;line-height:1.55}
+.extra .placeholder{padding:10px 12px;border-width:1.5px}
+.gallery{background:var(--sky);padding:28px 0 54px;position:relative;overflow:hidden}
+.gallery .section-head{margin-top:14px}
+.gallery .mark:after{background:var(--cream)}
+.gallery-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px 14px;padding:4px 2px 0}
+.snap{background:var(--cream);padding:7px 7px 0;border:2px solid var(--ink);border-radius:24px;box-shadow:0 4px 0 var(--ink);transform:rotate(-1.5deg);transition:transform .2s cubic-bezier(.3,1.6,.5,1)}
+.snap:nth-child(even){transform:rotate(1.5deg);margin-top:12px;margin-bottom:-12px}
+.snap:hover{transform:rotate(0) translateY(-4px);z-index:1}
+.snap .pic{overflow:hidden;border-radius:17px;aspect-ratio:4/5;background:var(--peach)}
+.snap img{width:100%;height:100%;object-fit:cover;object-position:center}
+.snap figcaption{font:700 16px/1.2 "Baloo 2",sans-serif;text-align:center;padding:9px 3px 10px}
+.snap.g1 img{object-position:center 40%}
+.snap.g3 img{object-position:center 55%}
+.gallery-foot{text-align:center;margin-top:38px}
+.gallery-links{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+.photo-note{font-size:13px;line-height:1.5;margin-top:18px}
+.story{background:var(--cream);padding:28px 0 56px}
+.story-grid{display:grid;gap:28px;align-items:center}
+.story .kicker,.visit .kicker{justify-content:flex-start}
+.story-art{position:relative;background:var(--coral);border:2px solid var(--ink);border-radius:40px 40px 100px 40px;padding:36px 24px;overflow:hidden;text-align:center}
+.story-art .logo-big{width:190px;height:190px;margin:0 auto;background:#fff;border:3px solid var(--ink);border-radius:50%;transform:rotate(-6deg);box-shadow:5px 6px 0 var(--ink)}
+.story-art .story-badge{display:inline-block;margin-top:24px;background:var(--cream);border:2px solid var(--ink);border-radius:999px;padding:5px 16px;font:700 21px/1.3 "Baloo 2",sans-serif;transform:rotate(2deg)}
+.story-art .sparkle{width:36px;height:36px}
+.story-art .a{top:18px;left:22px;color:var(--cream)}
+.story-art .b{bottom:24px;right:24px;color:var(--sun)}
+.story-copy p{margin-top:16px}
+.story-copy h2{margin-bottom:6px}
+.visit{background:var(--sun);padding:28px 0 54px}
+.visit-head{text-align:center;margin:12px 0 28px}
+.location-grid{display:grid;gap:22px}
+.hours-card,.place-card{background:var(--cream);padding:22px 20px;box-shadow:0 5px 0 var(--ink)}
+.hours-top{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+caption{text-align:left;font-size:14px;line-height:1.5;margin-bottom:10px;color:var(--muted)}
+th,td{padding:10px 0;border-bottom:1px solid #123B4A40;text-align:left;vertical-align:top}
+th{font-weight:700}
+td{text-align:right;font-weight:600}
+tr:last-child th,tr:last-child td{border-bottom:0}
+.hours-card .placeholder{margin-top:14px;background:var(--white)}
+.map{display:block;overflow:hidden;border:2px solid var(--ink);border-radius:21px;margin-bottom:20px;background:var(--white)}
+.map iframe{width:100%;aspect-ratio:7/5;border:0;display:block;min-height:240px;background:#fff}
+address{font-style:normal}
+.place-card address{font-size:17px;font-weight:700;margin-top:8px}
+.place-meta{font-size:14px;color:var(--muted);margin-top:8px}
+.place-actions{display:flex;flex-direction:column;gap:12px;margin-top:18px}
+.contact-lines{margin-top:18px;padding-top:14px;border-top:1.5px dashed #123B4A66;font-size:15px}
+.contact-lines a{display:inline-flex;align-items:center;min-height:36px;font-weight:700;overflow-wrap:anywhere}
+.cta{background:var(--coral);padding:30px 0 42px;position:relative;overflow:hidden;text-align:center}
+.cta-inner{position:relative;max-width:850px;margin:auto}
+.cta h2{font-size:48px;line-height:.98}
+.cta p{font-size:18px;font-weight:600;margin:16px auto 24px;max-width:520px}
+.cta-actions{display:flex;flex-direction:column;align-items:stretch;gap:12px}
+.cta .paw{width:48px;height:48px;margin:0 auto 10px;transform:rotate(-14deg)}
+.cta-deco{position:absolute;pointer-events:none;display:none}
+.footer{background:var(--ink);color:var(--cream);padding:34px 0 28px}
+.footer-grid{display:grid;gap:24px}
+.footer .brand-name{color:var(--cream)}
+.footer .brand img{border-color:var(--cream)}
+.footer p{font-size:15px}
+.footer a{text-underline-offset:4px}
+.footer-links{display:flex;flex-wrap:wrap;gap:4px 22px}
+.footer-links a{display:inline-flex;align-items:center;min-height:40px;font-weight:700;font-size:15px}
+.footer-bottom{margin-top:26px;padding-top:18px;border-top:1px solid #FFF8E966;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+.footer-bottom p{font-size:13px}
+
+@media(min-width:700px){
+ .wrap{padding-inline:32px}
+ .hero-actions{flex-direction:row;flex-wrap:wrap;align-items:center}
+ .hero-note{width:100%;text-align:left}
+ .hero-visual{height:520px}
+ .hero-burst{width:500px;height:500px}
+ .hero-photo{width:360px;height:410px;top:54px}
+ .mini-photo{right:30px;width:150px;height:150px}
+ .boom{left:28px;width:150px;height:150px}
+ .boom span{font-size:44px}
+ .gallery-grid{grid-template-columns:repeat(3,1fr);gap:26px 20px}
+ .snap:nth-child(even){margin:12px 0 -12px}
+ .service-cards{grid-template-columns:1fr 1fr;gap:24px}
+ .cta-actions{flex-direction:row;justify-content:center;flex-wrap:wrap}
+ .quick{display:grid;grid-template-columns:repeat(3,1fr)}
+ .quick>div{flex-direction:column}
+ .quick>div+div{border-top:0;border-left:1.5px dashed #123B4A66}
+}
+@media(min-width:1024px){
+ body{font-size:18px;line-height:1.6}
+ .wrap{padding-inline:40px}
+ h1{font-size:108px;line-height:.91}
+ h2{font-size:64px;line-height:1}
+ h3{font-size:40px}
+ .header{padding-top:24px}
+ .header-row{gap:28px}
+ .brand img{width:62px;height:62px}
+ .brand-name{font-size:28px}
+ .brand-name small{font-size:12px}
+ nav{margin:0 0 0 auto;order:0;width:auto}
+ .header-call{order:1}
+ nav ul{gap:2px}
+ nav a{padding:4px 16px;font-size:16px}
+ .header-call{min-height:50px;padding:8px 20px;font-size:18px}
+ .header-call .desk{display:inline}.header-call .mob{display:none}
+ .hero{padding-top:42px;padding-bottom:22px;display:grid;grid-template-columns:1.02fr .98fr;align-items:center;gap:30px}
+ .hero>div{min-width:0}
+ .hero h1{max-width:none}
+ .hero h1 .line2{padding:0 20px 7px;border-width:2.5px;border-radius:32px 38px 24px 34px;box-shadow:6px 7px 0 var(--ink)}
+ .lead{font-size:21px;line-height:1.5;margin-top:28px}
+ .hero-actions{margin-top:30px;gap:14px}
+ .hero-note{font-size:15px}
+ .hero-visual{height:610px;margin:0}
+ .hero-burst{width:600px;height:600px;top:0}
+ .hero-photo{width:410px;height:480px;top:60px;border-width:12px}
+ .mini-photo{width:176px;height:176px;right:-4px;bottom:18px;padding:8px;border-radius:30px}
+ .boom{width:164px;height:164px;left:-20px;bottom:54px}
+ .boom span{font-size:49px}
+ .sparkle{width:44px;height:44px}
+ .sp1{right:4px;top:28px}
+ .sp2{left:0;top:120px;width:28px;height:28px}
+ .wave{height:80px}
+ .services{padding:36px 0 88px}
+ .quick>div{flex-direction:row;align-items:center;padding:22px 24px;gap:14px}
+ .quick strong{font-size:21px}
+ .quick p{font-size:15px}
+ .section-head{margin:78px auto 42px}
+ .section-head p:last-child{font-size:19px}
+ .service-cards{gap:36px}
+ .service{padding:32px 36px 28px;border-radius:38px}
+ .service.full{transform:rotate(-1deg)}
+ .service.bath{transform:rotate(1deg)}
+ .service h3{font-size:46px}
+ .service-icon,.service-icon>.burst{width:78px;height:78px}
+ .service-icon>.icon{width:30px;height:30px}
+ .checklist{gap:10px 18px}
+ .checklist li{font-size:16px;line-height:1.4}
+ .extras{margin-top:44px;border-radius:34px}
+ .extras h3{padding:24px 32px 18px;font-size:32px}
+ .extra{grid-template-columns:300px 1fr 310px;align-items:center;gap:28px;padding:22px 32px}
+ .extra p{font-size:16px}
+ .gallery{padding:42px 0 84px}
+ .gallery .section-head{margin-top:20px}
+ .gallery-grid{grid-template-columns:repeat(3,1fr);gap:32px 30px}
+ .snap{padding:11px 11px 0;border-radius:32px;transform:rotate(-1.8deg)}
+ .snap:nth-child(3n+2){transform:rotate(1.2deg);margin-top:18px;margin-bottom:-18px}
+ .snap:nth-child(3n){transform:rotate(1.8deg);margin:0}
+ .snap:nth-child(even):nth-child(3n){transform:rotate(1.8deg)}
+ .snap .pic{aspect-ratio:4/3.45;border-radius:23px}
+ .snap.g1 img{object-position:center 35%}
+ .snap.g2 img{object-position:center 18%}
+ .snap.g4 img{object-position:center 18%}
+ .snap.g5 img{object-position:center center}
+ .snap.g6 img{object-position:center 55%}
+ .snap figcaption{font-size:21px;padding:12px 4px 13px}
+ .gallery-foot{margin-top:56px}
+ .photo-note{font-size:14px}
+ .story{padding:44px 0 88px}
+ .story-grid{grid-template-columns:.85fr 1.15fr;gap:80px}
+ .story-art{padding:58px 40px;border-radius:60px 60px 150px 60px;transform:rotate(-2deg)}
+ .story-art .logo-big{width:280px;height:280px}
+ .story h2{font-size:64px}
+ .story-copy p{font-size:19px;max-width:620px}
+ .visit{padding:44px 0 88px}
+ .visit-head{margin:18px 0 40px}
+ .visit-head h2{font-size:64px}
+ .location-grid{grid-template-columns:.8fr 1.2fr;gap:32px;align-items:start}
+ .hours-card,.place-card{padding:30px;border-radius:36px}
+ table{font-size:17px}
+ th,td{padding:12px 0}
+ .place-card{display:grid;grid-template-columns:1fr; }
+ .place-actions{flex-direction:row}
+ .place-actions .btn{flex:1}
+ .contact-lines{display:flex;flex-wrap:wrap;justify-content:space-between;column-gap:18px}
+ .cta{padding:44px 0 62px}
+ .cta h2{font-size:82px}
+ .cta p{font-size:21px}
+ .cta-deco{display:block;width:180px;height:180px;top:50%;transform:translateY(-50%)}
+ .cta-deco.l{left:calc(50% - 620px);transform:translateY(-50%) rotate(-15deg)}
+ .cta-deco.r{right:calc(50% - 620px);transform:translateY(-50%) rotate(14deg);width:130px;height:130px}
+ .footer{padding:44px 0 30px}
+ .footer-grid{grid-template-columns:1.1fr 1fr 1fr;gap:40px;align-items:center}
+ .footer .footer-links{justify-content:flex-end}
+}
+@media(min-width:1024px) and (max-width:1279px){
+ h1{font-size:86px}
+ .hero-burst{width:460px;height:460px;top:50px}
+ .hero-photo{width:330px;height:400px;top:80px}
+ .cta-deco{display:none}
+ .extra{grid-template-columns:1fr 1fr}
+ .extra-title{grid-column:1/-1}
+}
+@media(max-width:359px){
+ h1{font-size:48px}
+ .brand-name{font-size:20px}
+ .header-call{padding-inline:10px}
+ .checklist{grid-template-columns:1fr}
+}
+
+/* Corrections and responsive refinements */
+.top{background:var(--coral)}
+.top{background:transparent}
+.top .header{background:var(--coral);max-width:none}
+.header{background:var(--coral);max-width:none!important}
+.header-row{max-width:1160px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px 10px;align-items:center}
+.header-row>nav{grid-column:1/-1;width:100%;margin:0}
+nav a{white-space:nowrap;padding-inline:4px;font-size:14px}
+.hero-wrap{background:var(--coral);overflow:hidden;position:relative}
+.boom{display:block}
+.boom span{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);white-space:nowrap;font-size:29px;line-height:1}
+.hero h1{font-size:46px;line-height:1.02;max-width:none}
+.hero h1 .line2{white-space:nowrap;margin-top:12px;padding:2px 10px 6px;font-size:inherit}
+.service{display:flex;flex-direction:column}
+.service .btn{margin-top:auto}
+.service .checklist{margin-bottom:22px}
+.section-head{isolation:isolate}
+.story-copy,.section-head{isolation:isolate}
+.visit,.visit-head{ }
+.visit .kicker{justify-content:center}
+.visit{background:var(--sky)}
+.cta p{max-width:680px;text-wrap:balance}
+.gallery-links .btn{flex:1 1 140px}
+.contact-lines a{gap:8px}
+@media(max-width:699px){
+ .hero{padding-top:26px}
+ .hero-actions{gap:10px;margin-top:20px}
+ .hero-visual{height:374px}
+ .hero-burst{width:350px;height:350px;top:12px}
+ .hero-photo{width:254px;height:286px;top:36px}
+ .mini-photo{width:112px;height:112px}
+ .story-art{display:flex;align-items:center;justify-content:center;gap:20px;padding:22px 20px;border-radius:30px 30px 60px 30px}
+ .story-art .logo-big{width:126px;height:126px;margin:0}
+ .story-art .story-badge{margin:0;font-size:18px;padding:5px 10px}
+ .story-art .sparkle{display:none}
+ .snap .pic{aspect-ratio:1/1.08}
+}
+@media(min-width:700px){
+ .boom span{font-size:35px}
+}
+@media(min-width:1024px){
+ nav a{padding:4px 16px;font-size:16px}
+ .header{max-width:none!important}
+ .header-row{grid-template-columns:auto 1fr auto;gap:28px}
+ .header-row>nav{grid-column:auto;justify-self:end;width:auto}
+ .hero{grid-template-columns:1.12fr .88fr;gap:24px}
+ .hero h1{font-size:84px;line-height:1}
+ .hero h1 .line2{margin-top:16px;padding:2px 18px 8px}
+ .hero-visual{height:570px}
+ .hero-burst{width:550px;height:550px;top:8px}
+ .hero-photo{width:380px;height:445px;top:56px}
+ .boom{width:158px;height:158px;left:-8px}
+ .boom span{font-size:37px}
+ .extra{grid-template-columns:320px minmax(0,1fr) 280px;gap:22px}
+ .location-grid{align-items:stretch}
+ .hours-card{display:flex;flex-direction:column}
+ .hours-card table{flex:1}
+ .hours-card .placeholder{margin-top:auto;margin-top:24px}
+ .location-grid{align-items:center}
+}
+@media(min-width:1024px) and (max-width:1279px){
+ .hero h1{font-size:68px}
+ .hero-burst{width:440px;height:440px;top:45px}
+ .hero-photo{width:310px;height:370px;top:78px}
+ .extra{grid-template-columns:1fr 1fr}
+ .extra-title{grid-column:1/-1}
+}
+@media(max-width:359px){
+ .hero h1{font-size:37px}
+ .header-row{grid-template-columns:minmax(0,1fr) auto}
+}
+
+.header-row>.brand{grid-column:1;grid-row:1}
+.header-row>.header-call{grid-column:2;grid-row:1}
+.header-row>nav{grid-column:1/-1;grid-row:2}
+@media(min-width:1024px){
+ .header-row>nav{grid-column:2;grid-row:1}
+ .header-row>.header-call{grid-column:3;grid-row:1}
+ .hero h1{font-size:88px}
+}
+@media(min-width:1024px) and (max-width:1279px){
+ .hero h1{font-size:68px}
+}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ *,*:before,*:after{transition:none!important;animation:none!important}
+ .btn:hover,.btn:active{transform:none}
+}
+
+/* Brand red surfaces use cream type; ink only on cream stickers/pills */
+.top,.header,.hero-wrap,.cta{color:var(--on-coral)}
+.header .brand-name,.header .brand-name small{color:var(--on-coral)}
+.header nav,.header nav a{color:var(--ink)}
+.hero-wrap .lead,.hero-wrap .hero-note,.hero-wrap .hero-note a,.cta p,.cta p a{color:var(--on-coral)}
+.hero-wrap h1{color:var(--on-coral)}
+.hero-wrap h1 .line2{color:var(--ink);background:var(--cream)}
+.hero-wrap .eyebrow{background:var(--cream);color:var(--ink)}
+.story-art{color:var(--ink)}
+.cta h2,.cta .paw{color:var(--on-coral)}
+.mark:after{background:#E57373}
+.header .brand img{background:#fff}
+.footer .brand img{background:transparent;border-color:var(--cream)}
+
+</style>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Boom Town Groomer",
+  "description": "Affordable grooming in Bryan-College Station.",
+  "url": "https://boomtowngroomer.com/",
+  "telephone": "+19795957904",
+  "email": "groom@boomtowngroomer.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "415 Graham Road",
+    "addressLocality": "College Station",
+    "addressRegion": "TX",
+    "postalCode": "77845",
+    "addressCountry": "US"
+  },
+  "sameAs": [
+    "https://www.facebook.com/p/Boom-Town-Groomer-100063487426247/",
+    "https://www.instagram.com/boomtowngroomer/"
+  ],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Pet grooming services",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Full Groom",
+          "description": "Includes: Shampoo, Conditioner, Blow Dry, Furminator, Hair Clip/Cut, Sani-trim, Ear Cleaning, Breath Refresh, Nail Trim, Gland Express, Doggie Cologne. Price varies by size and type."
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Bath and Blow Dry",
+          "description": "Includes: Shampoo, Conditioner, Blow Dry, Furminator, Ear Cleaning, Breath Refresh, Nail Trim, Gland Express, Doggie Cologne. Price varies by size and type."
+        }
+      }
+    ]
+  }
+}</script>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<div class="top" style="background:var(--coral)">
+<header class="header wrap">
+ <div class="header-row">
+  <a class="brand" href="#top" aria-label="Boom Town Groomer, back to top"><img src="assets/btg-logo-dark.png" width="500" height="500" alt=""><span class="brand-name">Boom Town<small>Groomer</small></span></a>
+  <nav aria-label="Main"><ul><li><a href="#services">Services</a></li><li><a href="#gallery">Gallery</a></li><li><a href="#story">Our story</a></li><li><a href="#visit">Visit us</a></li></ul></nav>
+  <a class="btn primary header-call" href="tel:+19795957904" aria-label="Call to book at (979) 595-7904"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.6 3.5 9.4 3c.7-.1 1.3.3 1.6.9l1.5 3.5c.3.6.1 1.3-.4 1.8L10 11a14 14 0 0 0 3 3l1.8-2.1c.5-.5 1.2-.7 1.8-.4l3.5 1.5c.6.3 1 .9.9 1.6l-.5 2.8c-.2 1.2-1.2 2.1-2.4 2.1C10.2 19.5 4.5 13.8 4.5 5.9c0-1.2.9-2.2 2.1-2.4Z"/></svg><span class="mob">Call</span><span class="desk">Call to book</span></a>
+ </div>
+</header>
+</div>
+<main id="main">
+<div class="hero-wrap">
+<section class="hero wrap" aria-labelledby="hero-title">
+ <div>
+  <span class="eyebrow"><svg class="paw" viewBox="0 0 64 64" fill="currentColor" aria-hidden="true"><ellipse cx="32" cy="43" rx="15" ry="12"/><ellipse cx="13" cy="28" rx="6.5" ry="9" transform="rotate(-25 13 28)"/><ellipse cx="25" cy="16" rx="6.5" ry="9" transform="rotate(-8 25 16)"/><ellipse cx="40" cy="16" rx="6.5" ry="9" transform="rotate(8 40 16)"/><ellipse cx="52" cy="28" rx="6.5" ry="9" transform="rotate(25 52 28)"/></svg>Pet grooming · College Station, TX</span>
+  <h1 id="hero-title">Happy pup.<br><span class="line2">Happy parent!</span></h1>
+  <p class="lead">Affordable grooming in Bryan-College Station. Bring your fur baby in for a full groom or a fresh bath and blow dry.</p>
+  <div class="hero-actions">
+   <a class="btn primary" href="tel:+19795957904"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.6 3.5 9.4 3c.7-.1 1.3.3 1.6.9l1.5 3.5c.3.6.1 1.3-.4 1.8L10 11a14 14 0 0 0 3 3l1.8-2.1c.5-.5 1.2-.7 1.8-.4l3.5 1.5c.6.3 1 .9.9 1.6l-.5 2.8c-.2 1.2-1.2 2.1-2.4 2.1C10.2 19.5 4.5 13.8 4.5 5.9c0-1.2.9-2.2 2.1-2.4Z"/></svg><span>Call to book</span></a>
+   <a class="btn light" href="https://boomtowngroomer.myonlineappointment.com/booking/?sid=0&amp;guid=753c0c29-adbf-4ef4-8340-4da66c1ac2f7&amp;customerId=762855" target="_blank" rel="noopener">Book online<svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+   <p class="hero-note">Call or text <a href="tel:+19795957904">(979) 595-7904</a> · <a href="sms:+19795957904">Send a text</a></p>
+  </div>
+ </div>
+ <div class="hero-visual">
+  <svg class="burst hero-burst" viewBox="0 0 100 100" aria-hidden="true"><polygon points="50.00,1.00 57.12,9.62 66.76,3.96 70.50,14.49 81.50,12.46 81.41,23.65 92.44,25.50 88.53,35.98 98.26,41.49 91.00,50.00 98.26,58.51 88.53,64.02 92.44,74.50 81.41,76.35 81.50,87.54 70.50,85.51 66.76,96.04 57.12,90.38 50.00,99.00 42.88,90.38 33.24,96.04 29.50,85.51 18.50,87.54 18.59,76.35 7.56,74.50 11.47,64.02 1.74,58.51 9.00,50.00 1.74,41.49 11.47,35.98 7.56,25.50 18.59,23.65 18.50,12.46 29.50,14.49 33.24,3.96 42.88,9.62" fill="#A9DDF5" stroke="#123B4A" stroke-width="1.2" stroke-linejoin="round"/></svg>
+  <div class="hero-photo"><img src="assets/arlo-shepherd.jpg" width="933" height="1000" alt="Arlo, a German Shepherd wearing a bandana, after bath time at Boom Town Groomer" fetchpriority="high"></div>
+  <div class="boom" aria-hidden="true"><svg class="burst " viewBox="0 0 100 100" aria-hidden="true"><polygon points="50.00,1.00 59.84,13.29 74.50,7.56 76.87,23.13 92.44,25.50 86.71,40.16 99.00,50.00 86.71,59.84 92.44,74.50 76.87,76.87 74.50,92.44 59.84,86.71 50.00,99.00 40.16,86.71 25.50,92.44 23.13,76.87 7.56,74.50 13.29,59.84 1.00,50.00 13.29,40.16 7.56,25.50 23.13,23.13 25.50,7.56 40.16,13.29" fill="#FFE17D" stroke="#123B4A" stroke-width="1.2" stroke-linejoin="round"/></svg><span>BOOM!</span></div>
+  <div class="mini-photo"><img src="assets/tuxedo-cat.jpg" width="750" height="1000" alt="Black-and-white cat with fluffy white paws resting on a bright green blanket"></div>
+  <svg class="sparkle sp1" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 2c2 12 6 16 18 18-12 2-16 6-18 18-2-12-6-16-18-18 12-2 16-6 18-18Z" fill="currentColor"/></svg><svg class="sparkle sp2" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 2c2 12 6 16 18 18-12 2-16 6-18 18-2-12-6-16-18-18 12-2 16-6 18-18Z" fill="currentColor"/></svg>
+ </div>
+</section>
+</div>
+
+<div class="wave" style="background:#C62828" aria-hidden="true"><svg viewBox="0 0 1440 100" preserveAspectRatio="none"><path d="M0 38C180 78 330 0 530 22C750 46 880 82 1080 42C1220 14 1330 14 1440 32V100H0Z" fill="#FFF8E9" opacity=".45"/><path d="M0 62C200 18 380 28 570 52C790 80 980 28 1160 30C1300 32 1380 54 1440 60V100H0Z" fill="#FFF8E9"/></svg></div>
+<section class="services" id="services" aria-labelledby="services-title">
+ <div class="wrap">
+  <aside class="quick" aria-label="Quick contact information">
+   <div><span class="qicon"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.6 3.5 9.4 3c.7-.1 1.3.3 1.6.9l1.5 3.5c.3.6.1 1.3-.4 1.8L10 11a14 14 0 0 0 3 3l1.8-2.1c.5-.5 1.2-.7 1.8-.4l3.5 1.5c.6.3 1 .9.9 1.6l-.5 2.8c-.2 1.2-1.2 2.1-2.4 2.1C10.2 19.5 4.5 13.8 4.5 5.9c0-1.2.9-2.2 2.1-2.4Z"/></svg></span><div><strong>Call or text to book</strong><p><a href="tel:+19795957904">(979) 595-7904</a></p></div></div>
+   <div><span class="qicon"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 11-8 11S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></svg></span><div><strong>Find the salon</strong><p><a href="https://www.google.com/maps/search/?api=1&amp;query=Boom+Town+Groomer+415+Graham+Road+College+Station+TX+77845" target="_blank" rel="noopener">415 Graham Road<br>College Station, TX 77845</a></p></div></div>
+   <div><span class="qicon"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg></span><div><strong>Hours <span class="ph">PLACEHOLDER</span></strong><p><a href="#visit">Mon–Sat 8 AM–7 PM<br>Sun 9 AM–5 PM</a></p></div></div>
+  </aside>
+
+  <div class="section-head">
+   <p class="kicker"><svg class="paw" viewBox="0 0 64 64" fill="currentColor" aria-hidden="true"><ellipse cx="32" cy="43" rx="15" ry="12"/><ellipse cx="13" cy="28" rx="6.5" ry="9" transform="rotate(-25 13 28)"/><ellipse cx="25" cy="16" rx="6.5" ry="9" transform="rotate(-8 25 16)"/><ellipse cx="40" cy="16" rx="6.5" ry="9" transform="rotate(8 40 16)"/><ellipse cx="52" cy="28" rx="6.5" ry="9" transform="rotate(25 52 28)"/></svg>Grooming services</p>
+   <h2 id="services-title">Let’s get <span class="mark">grooming!</span></h2>
+   <p>Choose a grooming service, then call to book your pet’s appointment.</p>
+  </div>
+  <div class="service-cards">
+   <article class="card service full">
+ <div class="service-top"><span class="service-icon"><svg class="burst " viewBox="0 0 100 100" aria-hidden="true"><polygon points="50.00,1.00 57.61,11.75 68.75,4.73 71.67,17.57 84.65,15.35 82.43,28.33 95.27,31.25 88.25,42.39 99.00,50.00 88.25,57.61 95.27,68.75 82.43,71.67 84.65,84.65 71.67,82.43 68.75,95.27 57.61,88.25 50.00,99.00 42.39,88.25 31.25,95.27 28.33,82.43 15.35,84.65 17.57,71.67 4.73,68.75 11.75,57.61 1.00,50.00 11.75,42.39 4.73,31.25 17.57,28.33 15.35,15.35 28.33,17.57 31.25,4.73 42.39,11.75" fill="#FFE17D" stroke="#123B4A" stroke-width="1.2" stroke-linejoin="round"/></svg><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.2 8.1 20 19M8.2 15.9 20 5"/></svg></span><span class="price-tag">Price varies by size and type</span></div>
+ <h3>Full Groom</h3>
+ <p class="includes">Includes</p>
+ <ul class="checklist"><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Shampoo</span></li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Conditioner</span></li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Blow Dry</span></li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Furminator</span></li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Hair Clip/Cut</span></li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Sani-trim</span></li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Ear Cleaning</span></li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Breath Refresh</span></li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Nail Trim</span></li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Gland Express</span></li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Doggie Cologne</span></li></ul>
+ <a class="btn primary" href="tel:+19795957904"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.6 3.5 9.4 3c.7-.1 1.3.3 1.6.9l1.5 3.5c.3.6.1 1.3-.4 1.8L10 11a14 14 0 0 0 3 3l1.8-2.1c.5-.5 1.2-.7 1.8-.4l3.5 1.5c.6.3 1 .9.9 1.6l-.5 2.8c-.2 1.2-1.2 2.1-2.4 2.1C10.2 19.5 4.5 13.8 4.5 5.9c0-1.2.9-2.2 2.1-2.4Z"/></svg><span>Call to book</span></a>
+ </article>
+   <article class="card service bath">
+ <div class="service-top"><span class="service-icon"><svg class="burst " viewBox="0 0 100 100" aria-hidden="true"><polygon points="50.00,1.00 57.61,11.75 68.75,4.73 71.67,17.57 84.65,15.35 82.43,28.33 95.27,31.25 88.25,42.39 99.00,50.00 88.25,57.61 95.27,68.75 82.43,71.67 84.65,84.65 71.67,82.43 68.75,95.27 57.61,88.25 50.00,99.00 42.39,88.25 31.25,95.27 28.33,82.43 15.35,84.65 17.57,71.67 4.73,68.75 11.75,57.61 1.00,50.00 11.75,42.39 4.73,31.25 17.57,28.33 15.35,15.35 28.33,17.57 31.25,4.73 42.39,11.75" fill="#A9DDF5" stroke="#123B4A" stroke-width="1.2" stroke-linejoin="round"/></svg><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3s7 7.5 7 12a7 7 0 0 1-14 0c0-4.5 7-12 7-12Z"/><path d="M9 15.5c.4 1.4 1.4 2.2 3 2.2"/></svg></span><span class="price-tag">Price varies by size and type</span></div>
+ <h3>Bath and Blow Dry</h3>
+ <p class="includes">Includes</p>
+ <ul class="checklist"><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Shampoo</span></li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Conditioner</span></li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Blow Dry</span></li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Furminator</span></li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Ear Cleaning</span></li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Breath Refresh</span></li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Nail Trim</span></li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Gland Express</span></li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Doggie Cologne</span></li></ul>
+ <a class="btn primary" href="tel:+19795957904"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.6 3.5 9.4 3c.7-.1 1.3.3 1.6.9l1.5 3.5c.3.6.1 1.3-.4 1.8L10 11a14 14 0 0 0 3 3l1.8-2.1c.5-.5 1.2-.7 1.8-.4l3.5 1.5c.6.3 1 .9.9 1.6l-.5 2.8c-.2 1.2-1.2 2.1-2.4 2.1C10.2 19.5 4.5 13.8 4.5 5.9c0-1.2.9-2.2 2.1-2.4Z"/></svg><span>Call to book</span></a>
+ </article>
+  </div>
+
+  <div class="extras">
+   <h3>More from the salon</h3>
+   <div class="extra">
+    <div class="extra-title"><span class="dot"><svg class="paw" viewBox="0 0 64 64" fill="currentColor" aria-hidden="true"><ellipse cx="32" cy="43" rx="15" ry="12"/><ellipse cx="13" cy="28" rx="6.5" ry="9" transform="rotate(-25 13 28)"/><ellipse cx="25" cy="16" rx="6.5" ry="9" transform="rotate(-8 25 16)"/><ellipse cx="40" cy="16" rx="6.5" ry="9" transform="rotate(8 40 16)"/><ellipse cx="52" cy="28" rx="6.5" ry="9" transform="rotate(25 52 28)"/></svg></span><h4>Dirty Dog Deal</h4></div>
+    <p>Lux bath with our signature shampoo, then a blow dry and brush out. Posted on Facebook on Oct. 24, 2025 as $35 &amp; up.</p>
+    <div class="placeholder"><span class="ph">PLACEHOLDER</span><br>Confirm current price and availability.</div>
+   </div>
+   <div class="extra">
+    <div class="extra-title"><span class="dot" style="background:var(--sky)"><svg class="paw" viewBox="0 0 64 64" fill="currentColor" aria-hidden="true"><ellipse cx="32" cy="43" rx="15" ry="12"/><ellipse cx="13" cy="28" rx="6.5" ry="9" transform="rotate(-25 13 28)"/><ellipse cx="25" cy="16" rx="6.5" ry="9" transform="rotate(-8 25 16)"/><ellipse cx="40" cy="16" rx="6.5" ry="9" transform="rotate(8 40 16)"/><ellipse cx="52" cy="28" rx="6.5" ry="9" transform="rotate(25 52 28)"/></svg></span><h4>Bunny nail trimming</h4></div>
+    <p>Our Facebook posts from September 2025 mentioned nail trimming for bunnies.</p>
+    <div class="placeholder"><span class="ph">PLACEHOLDER</span><br>Confirm current price and availability.</div>
+   </div>
+   <div class="extra">
+    <div class="extra-title"><span class="dot" style="background:var(--peach)"><svg class="paw" viewBox="0 0 64 64" fill="currentColor" aria-hidden="true"><ellipse cx="32" cy="43" rx="15" ry="12"/><ellipse cx="13" cy="28" rx="6.5" ry="9" transform="rotate(-25 13 28)"/><ellipse cx="25" cy="16" rx="6.5" ry="9" transform="rotate(-8 25 16)"/><ellipse cx="40" cy="16" rx="6.5" ry="9" transform="rotate(8 40 16)"/><ellipse cx="52" cy="28" rx="6.5" ry="9" transform="rotate(25 52 28)"/></svg></span><h4>Other services</h4></div>
+    <p>Ask when you call about grooming for your pet.</p>
+    <div class="placeholder"><span class="ph">PLACEHOLDER</span><br>Owner to supply any additional services and prices.</div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<div class="wave" style="background:#FFF8E9" aria-hidden="true"><svg viewBox="0 0 1440 100" preserveAspectRatio="none"><path d="M0 30C210 0 360 62 560 54C780 44 920 0 1120 16C1280 28 1360 62 1440 42V100H0Z" fill="#A9DDF5" opacity=".45"/><path d="M0 62C200 18 380 28 570 52C790 80 980 28 1160 30C1300 32 1380 54 1440 60V100H0Z" fill="#A9DDF5"/></svg></div>
+<section class="gallery" id="gallery" aria-labelledby="gallery-title">
+ <div class="wrap">
+  <div class="section-head">
+   <p class="kicker"><svg class="paw" viewBox="0 0 64 64" fill="currentColor" aria-hidden="true"><ellipse cx="32" cy="43" rx="15" ry="12"/><ellipse cx="13" cy="28" rx="6.5" ry="9" transform="rotate(-25 13 28)"/><ellipse cx="25" cy="16" rx="6.5" ry="9" transform="rotate(-8 25 16)"/><ellipse cx="40" cy="16" rx="6.5" ry="9" transform="rotate(8 40 16)"/><ellipse cx="52" cy="28" rx="6.5" ry="9" transform="rotate(25 52 28)"/></svg>Pet photo gallery</p>
+   <h2 id="gallery-title">Look at these<br><span class="mark">furry faces!</span></h2>
+  </div>
+  <div class="gallery-grid"><figure class="snap g1"><div class="pic"><img src="assets/grooming-session.jpg" width="1536" height="2048" alt="Groomer drying a curly-coated dog on a grooming table"></div><figcaption>Grooming time</figcaption></figure><figure class="snap g2"><div class="pic"><img src="assets/penny-poodle.jpg" width="750" height="1000" alt="Penny, a white poodle standing on grass"></div><figcaption>Penny</figcaption></figure><figure class="snap g3"><div class="pic"><img src="assets/dog-at-kyle-field.jpg" width="828" height="830" alt="Small dark dog facing Kyle Field in College Station"></div><figcaption>Out in Aggieland</figcaption></figure><figure class="snap g4"><div class="pic"><img src="assets/mimi-poodle.jpg" width="750" height="1000" alt="Mimi, a light-colored poodle standing near a wooden fence"></div><figcaption>Mimi</figcaption></figure><figure class="snap g5"><div class="pic"><img src="assets/cream-doodle.jpg" width="750" height="1000" alt="Cream-colored curly dog standing on a wooden floor"></div><figcaption>Curly cream coat</figcaption></figure><figure class="snap g6"><div class="pic"><img src="assets/small-fluffy-dog.jpg" width="750" height="1000" alt="Small fluffy dog wearing a collar, looking up"></div><figcaption>Hello, little one</figcaption></figure></div>
+  <div class="gallery-foot">
+   <div class="gallery-links">
+    <a class="btn light" href="https://www.facebook.com/p/Boom-Town-Groomer-100063487426247/" target="_blank" rel="noopener">See us on Facebook<svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    <a class="btn light" href="https://www.instagram.com/boomtowngroomer/" target="_blank" rel="noopener">See us on Instagram<svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+   </div>
+   <p class="photo-note">Photos from Boom Town Groomer’s Nextdoor post and its Yahoo/Yelp business listing. PLACEHOLDER: owner approval needed for these photos and the logo before publishing.</p>
+  </div>
+ </div>
+</section>
+
+<div class="wave" style="background:#A9DDF5" aria-hidden="true"><svg viewBox="0 0 1440 100" preserveAspectRatio="none"><path d="M0 38C180 78 330 0 530 22C750 46 880 82 1080 42C1220 14 1330 14 1440 32V100H0Z" fill="#FFF8E9" opacity=".45"/><path d="M0 62C200 18 380 28 570 52C790 80 980 28 1160 30C1300 32 1380 54 1440 60V100H0Z" fill="#FFF8E9"/></svg></div>
+<section class="story" id="story" aria-labelledby="story-title">
+ <div class="wrap story-grid">
+  <div class="story-art">
+   <svg class="sparkle a" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 2c2 12 6 16 18 18-12 2-16 6-18 18-2-12-6-16-18-18 12-2 16-6 18-18Z" fill="currentColor"/></svg><svg class="sparkle b" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 2c2 12 6 16 18 18-12 2-16 6-18 18-2-12-6-16-18-18 12-2 16-6 18-18Z" fill="currentColor"/></svg>
+   <img class="logo-big" src="assets/btg-logo-dark.png" width="500" height="500" alt="Boom Town Groomer logo: a gray dog and an oil derrick with a red pump">
+   <span class="story-badge">Opened in 2020</span>
+  </div>
+  <div class="story-copy">
+   <p class="kicker" style="margin:0 0 10px"><svg class="paw" viewBox="0 0 64 64" fill="currentColor" aria-hidden="true"><ellipse cx="32" cy="43" rx="15" ry="12"/><ellipse cx="13" cy="28" rx="6.5" ry="9" transform="rotate(-25 13 28)"/><ellipse cx="25" cy="16" rx="6.5" ry="9" transform="rotate(-8 25 16)"/><ellipse cx="40" cy="16" rx="6.5" ry="9" transform="rotate(8 40 16)"/><ellipse cx="52" cy="28" rx="6.5" ry="9" transform="rotate(25 52 28)"/></svg>Our story</p>
+   <h2 id="story-title">It started with <span class="mark">four dogs.</span></h2>
+   <p>After months of searching for affordable grooming for their four dogs in College Station, Boom Town Groomer’s owner decided to open a pet grooming salon.</p>
+   <p>Boom Town Groomer announced its opening in October 2020. The salon’s Facebook page introduces it as: “Affordable Grooming in Bryan-College Station.”</p>
+  </div>
+ </div>
+</section>
+
+<div class="wave" style="background:#FFF8E9" aria-hidden="true"><svg viewBox="0 0 1440 100" preserveAspectRatio="none"><path d="M0 30C210 0 360 62 560 54C780 44 920 0 1120 16C1280 28 1360 62 1440 42V100H0Z" fill="#A9DDF5" opacity=".45"/><path d="M0 62C200 18 380 28 570 52C790 80 980 28 1160 30C1300 32 1380 54 1440 60V100H0Z" fill="#A9DDF5"/></svg></div>
+<section class="visit" id="visit" aria-labelledby="visit-title">
+ <div class="wrap">
+  <div class="visit-head">
+   <p class="kicker"><svg class="paw" viewBox="0 0 64 64" fill="currentColor" aria-hidden="true"><ellipse cx="32" cy="43" rx="15" ry="12"/><ellipse cx="13" cy="28" rx="6.5" ry="9" transform="rotate(-25 13 28)"/><ellipse cx="25" cy="16" rx="6.5" ry="9" transform="rotate(-8 25 16)"/><ellipse cx="40" cy="16" rx="6.5" ry="9" transform="rotate(8 40 16)"/><ellipse cx="52" cy="28" rx="6.5" ry="9" transform="rotate(25 52 28)"/></svg>Hours &amp; location</p>
+   <h2 id="visit-title">Come on over!</h2>
+  </div>
+  <div class="location-grid">
+   <div class="card hours-card">
+    <div class="hours-top"><h3>Hours</h3><span class="ph">PLACEHOLDER</span></div>
+    <table>
+     <caption>Listed hours differ between public directories. Please call to confirm before visiting.</caption>
+     <tbody><tr><th scope="row">Monday</th><td>8:00 AM – 7:00 PM</td></tr><tr><th scope="row">Tuesday</th><td>8:00 AM – 7:00 PM</td></tr><tr><th scope="row">Wednesday</th><td>8:00 AM – 7:00 PM</td></tr><tr><th scope="row">Thursday</th><td>8:00 AM – 7:00 PM</td></tr><tr><th scope="row">Friday</th><td>8:00 AM – 7:00 PM</td></tr><tr><th scope="row">Saturday</th><td>8:00 AM – 7:00 PM</td></tr><tr><th scope="row">Sunday</th><td>9:00 AM – 5:00 PM</td></tr></tbody>
+    </table>
+    <p class="placeholder"><span class="ph">PLACEHOLDER</span><br>Holiday hours have not been published.</p>
+   </div>
+   <div class="card place-card">
+    <div>
+     <div class="map"><iframe title="Map of Boom Town Groomer, 415 Graham Road, College Station" src="https://www.google.com/maps?q=415+Graham+Road,+College+Station,+TX+77845&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+     <h3>Boom Town Groomer</h3>
+     <address>415 Graham Road<br>College Station, TX 77845</address>
+     <p class="place-meta">Near the intersection of Graham Rd and Brandenburg Ln.</p>
+     <div class="place-actions">
+      <a class="btn primary" href="https://www.google.com/maps/dir/?api=1&amp;destination=415+Graham+Road,+College+Station,+TX+77845" target="_blank" rel="noopener"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 11-8 11S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></svg>Get directions</a>
+      <a class="btn light" href="https://www.google.com/maps/search/?api=1&amp;query=Boom+Town+Groomer+415+Graham+Road+College+Station+TX+77845" target="_blank" rel="noopener">View map<svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+     </div>
+     <div class="contact-lines">
+      <a href="tel:+19795957904"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.6 3.5 9.4 3c.7-.1 1.3.3 1.6.9l1.5 3.5c.3.6.1 1.3-.4 1.8L10 11a14 14 0 0 0 3 3l1.8-2.1c.5-.5 1.2-.7 1.8-.4l3.5 1.5c.6.3 1 .9.9 1.6l-.5 2.8c-.2 1.2-1.2 2.1-2.4 2.1C10.2 19.5 4.5 13.8 4.5 5.9c0-1.2.9-2.2 2.1-2.4Z"/></svg>(979) 595-7904</a>
+      <a href="mailto:groom@boomtowngroomer.com">groom@boomtowngroomer.com</a>
+      <a href="https://boomtowngroomer.myonlineappointment.com/booking/?sid=0&amp;guid=753c0c29-adbf-4ef4-8340-4da66c1ac2f7&amp;customerId=762855" target="_blank" rel="noopener">Book an appointment online</a>
+     </div>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<div class="wave" style="background:#A9DDF5" aria-hidden="true"><svg viewBox="0 0 1440 100" preserveAspectRatio="none"><path d="M0 38C180 78 330 0 530 22C750 46 880 82 1080 42C1220 14 1330 14 1440 32V100H0Z" fill="#C62828" opacity=".45"/><path d="M0 62C200 18 380 28 570 52C790 80 980 28 1160 30C1300 32 1380 54 1440 60V100H0Z" fill="#C62828"/></svg></div>
+<section class="cta" aria-labelledby="cta-title">
+ <svg class="burst cta-deco l" viewBox="0 0 100 100" aria-hidden="true"><polygon points="50.00,1.00 57.61,11.75 68.75,4.73 71.67,17.57 84.65,15.35 82.43,28.33 95.27,31.25 88.25,42.39 99.00,50.00 88.25,57.61 95.27,68.75 82.43,71.67 84.65,84.65 71.67,82.43 68.75,95.27 57.61,88.25 50.00,99.00 42.39,88.25 31.25,95.27 28.33,82.43 15.35,84.65 17.57,71.67 4.73,68.75 11.75,57.61 1.00,50.00 11.75,42.39 4.73,31.25 17.57,28.33 15.35,15.35 28.33,17.57 31.25,4.73 42.39,11.75" fill="#A9DDF5" stroke="#123B4A" stroke-width="1.2" stroke-linejoin="round"/></svg>
+ <svg class="burst cta-deco r" viewBox="0 0 100 100" aria-hidden="true"><polygon points="50.00,1.00 59.84,13.29 74.50,7.56 76.87,23.13 92.44,25.50 86.71,40.16 99.00,50.00 86.71,59.84 92.44,74.50 76.87,76.87 74.50,92.44 59.84,86.71 50.00,99.00 40.16,86.71 25.50,92.44 23.13,76.87 7.56,74.50 13.29,59.84 1.00,50.00 13.29,40.16 7.56,25.50 23.13,23.13 25.50,7.56 40.16,13.29" fill="#FFE17D" stroke="#123B4A" stroke-width="1.2" stroke-linejoin="round"/></svg>
+ <div class="wrap cta-inner">
+  <svg class="paw" viewBox="0 0 64 64" fill="currentColor" aria-hidden="true"><ellipse cx="32" cy="43" rx="15" ry="12"/><ellipse cx="13" cy="28" rx="6.5" ry="9" transform="rotate(-25 13 28)"/><ellipse cx="25" cy="16" rx="6.5" ry="9" transform="rotate(-8 25 16)"/><ellipse cx="40" cy="16" rx="6.5" ry="9" transform="rotate(8 40 16)"/><ellipse cx="52" cy="28" rx="6.5" ry="9" transform="rotate(25 52 28)"/></svg>
+  <h2 id="cta-title">Ready for a<br>fresh new fluff?</h2>
+  <p>Call or text <a href="tel:+19795957904">(979) 595-7904</a> to book your pet’s appointment.</p>
+  <div class="cta-actions">
+   <a class="btn primary" href="tel:+19795957904"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.6 3.5 9.4 3c.7-.1 1.3.3 1.6.9l1.5 3.5c.3.6.1 1.3-.4 1.8L10 11a14 14 0 0 0 3 3l1.8-2.1c.5-.5 1.2-.7 1.8-.4l3.5 1.5c.6.3 1 .9.9 1.6l-.5 2.8c-.2 1.2-1.2 2.1-2.4 2.1C10.2 19.5 4.5 13.8 4.5 5.9c0-1.2.9-2.2 2.1-2.4Z"/></svg><span>Call to book</span></a>
+   <a class="btn light" href="https://boomtowngroomer.myonlineappointment.com/booking/?sid=0&amp;guid=753c0c29-adbf-4ef4-8340-4da66c1ac2f7&amp;customerId=762855" target="_blank" rel="noopener">Book online<svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  </div>
+ </div>
+</section>
+</main>
+
+<div class="wave" style="background:#C62828" aria-hidden="true"><svg viewBox="0 0 1440 100" preserveAspectRatio="none"><path d="M0 30C210 0 360 62 560 54C780 44 920 0 1120 16C1280 28 1360 62 1440 42V100H0Z" fill="#123B4A" opacity=".45"/><path d="M0 62C200 18 380 28 570 52C790 80 980 28 1160 30C1300 32 1380 54 1440 60V100H0Z" fill="#123B4A"/></svg></div>
+<footer class="footer">
+ <div class="wrap">
+  <div class="footer-grid">
+   <a class="brand" href="#top"><img src="assets/btg-logo-circle.png" width="500" height="500" alt=""><span class="brand-name">Boom Town<small>Groomer</small></span></a>
+   <div><p>415 Graham Road, College Station, TX 77845</p><p><a href="tel:+19795957904">(979) 595-7904</a></p></div>
+   <div class="footer-links"><a href="https://www.facebook.com/p/Boom-Town-Groomer-100063487426247/" target="_blank" rel="noopener">Facebook</a><a href="https://www.instagram.com/boomtowngroomer/" target="_blank" rel="noopener">Instagram</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=415+Graham+Road,+College+Station,+TX+77845" target="_blank" rel="noopener">Directions</a></div>
+  </div>
+  <div class="footer-bottom"><p>© 2026 Boom Town Groomer</p><p>Mockup — content pending owner review</p></div>
+ </div>
+</footer>
+</body>
+</html>
